@@ -9,12 +9,12 @@ An autonomous Data Engineering & Collection pipeline that runs every single day 
 ---
 
 ### 📍 Latest Recorded Weather (Dhaka, Bangladesh)
-* **Last Updated:** `2026-11-29 04:59:30 (Asia/Dhaka)`
-* **Temperature:** `26.0 °C`
-* **Feels Like:** `28.0 °C`
-* **Relative Humidity:** `57%`
-* **Wind Speed:** `6.2 km/h`
-* **Total Days Tracked:** `18 days`
+* **Last Updated:** `2026-11-30 05:39:41 (Asia/Dhaka)`
+* **Temperature:** `27.5 °C`
+* **Feels Like:** `29.1 °C`
+* **Relative Humidity:** `48%`
+* **Wind Speed:** `6.3 km/h`
+* **Total Days Tracked:** `19 days`
 
 ---
 
